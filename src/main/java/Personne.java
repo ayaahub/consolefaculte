@@ -3,7 +3,7 @@ public abstract class Personne {
     private String nom;
     private String prenom ;
 
-    Personne (String id , String nom , String prenom){
+    Personne (String identifiant , String nom , String prenom){
         setIdentifiant(identifiant);
         setNom(nom);
         setPrenom(prenom);
