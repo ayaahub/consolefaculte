@@ -40,9 +40,9 @@ public abstract class Personne {
     }
         this.identifiant=identifiant.trim();
     }
-    public abstract void afficherinformation();
+    public abstract void afficherInformations();
     public String fichierligne(){
-        return identifiant +";" +nom + ";"+prenom +";" ;
+        return identifiant +";" +nom + ";"+prenom  ;
     }
     }
 
